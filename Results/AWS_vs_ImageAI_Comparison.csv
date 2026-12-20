@@ -1,0 +1,14 @@
+Q2_Image_ID,Q3_Master_Image_ID,Pin_ID,Pin_Title,AWS_Labels,AWS_Detection_Count,AWS_Avg_Confidence,ImageAI_Objects,ImageAI_Detection_Count,ImageAI_Avg_Confidence
+1,1,600245456596701484,NetSuite Data Warehouse- Analytics & Reporting,Box | Electronics | Hardware,3,92.12,tvmonitor,1,99.84
+5,2,914019686908412488,The Rise of Autonomous Order Booking: Can AI Predict Retailer Needs Better than Reps?,,0,,truck,1,97.58
+6,3,324962929389208187,,Architecture | Building | Warehouse | Person | Indoors,5,97.64,person | person,2,99.9
+7,4,329536897756606199,Advanced Warehouse Control System for Smarter Operation!,Computer | Electronics | Tablet Computer,3,99.99,cell phone,1,95.15
+9,5,180777372539520445,AI is Revolutionizing Logistics!,Architecture | Building | Warehouse,3,98.9,car,1,94.51
+10,6,517562182203337625,Inspired by Amazon: How Warehouse Automation Is Redefining the Future of Logistics,Architecture | Building | Factory | Manufacturing | Person,5,98.43,truck,1,93.15
+11,7,39688040461762833,How to Manage Warehouse Overflow and Optimize Ecommerce Storage,Architecture | Building | Warehouse | Person | Indoors,5,98.88,person | person | person | person | person,5,99.81
+12,8,1100356121440245334,Business management smart robotic warehouse AI Generated Image royalty free stock photog,Architecture | Building | Warehouse | Machine,4,94.38,,0,
+14,13,152207662400960511,Boost Your Business with AI-Enhanced Inventory Management,Architecture | Building | Warehouse | Box,4,99.24,,0,
+15,9,702772716894795338,RFID Scanner,Person,1,91.21,person | tvmonitor | cell phone,3,98.34
+16,10,4603523358688723008,Learn about advances in robotic case and each picking - The Robot Report,Robot,1,94.84,,0,
+17,11,34340015906906772,How automated inventory management systems work,Architecture | Building | Indoors | Factory,4,97.38,,0,
+19,12,4593882845629069696,Reinventing Supply Chains with Smart Technology,Architecture | Building | Warehouse | Factory,4,99.28,,0,

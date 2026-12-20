@@ -1,0 +1,101 @@
+Image_ID,Tool,Topic,ImageAI_Objects_90pct_plus,ChatGPT_Main_Objects,ChatGPT_Context_Analysis
+1,PinTwist,Warehouse Automation,tvmonitor,robotic arm; packages; computer screen; digital interface,Automated warehouse illustration with a robotic arm moving packages around a connected digital control system.
+2,PinTwist,Warehouse Automation,truck,warehouse; boxes; tablet dashboard; autonomous carts,Smart warehouse scene with boxes and a large digital tablet/dashboard used to monitor automated operations.
+3,PinTwist,Warehouse Automation,person; person,warehouse racks; boxes; worker; digital dashboards; forklift,"Warehouse interior with inventory racks, a worker, material-handling equipment, and multiple digital monitoring displays."
+4,PinTwist,Warehouse Automation,cell phone,worker; tablet; warehouse shelves; digital dashboard,Worker using a tablet-based warehouse management interface in front of storage racks.
+5,PinTwist,Warehouse Automation,car,warehouse; drones; autonomous vehicles; packages; digital screens,"AI logistics illustration showing a warehouse with drones, automated vehicles, packages, and digital monitoring screens."
+6,PinTwist,Warehouse Automation,truck,robotic arms; autonomous mobile robots; warehouse; shelves; boxes,Highly automated warehouse with robotic arms and mobile robots operating around shelves and boxes.
+7,PinTwist,Warehouse Automation,person; person; person; person; person,warehouse aisle; autonomous mobile robots; shelves; boxes,Long warehouse aisle with storage racks and small autonomous robots moving through the facility.
+8,PinTwist,Warehouse Automation,No ImageAI detection at >=90% threshold,warehouse; forklifts; robotic arm; boxes; shelves,"Warehouse scene with forklifts/industrial vehicles, a robotic arm, stacked boxes, and shelving."
+9,PinTwist,Warehouse Automation,person; tvmonitor; cell phone,handheld scanner; worker; digital interface; warehouse shelves,Worker using a handheld scanning device with a digital warehouse-control interface in the background.
+10,PinTwist,Warehouse Automation,No ImageAI detection at >=90% threshold,robotic arm; conveyor; boxes; warehouse shelves,Industrial robotic arm handling packages beside a conveyor in a warehouse.
+11,PinTwist,Warehouse Automation,No ImageAI detection at >=90% threshold,automated warehouse; boxes; mobile robots; conveyor,Bright automated warehouse with boxes and mobile transport robots moving along the floor.
+12,PinTwist,Warehouse Automation,No ImageAI detection at >=90% threshold,robotic arm; conveyor; packages; warehouse racks,Robotic arm working over a conveyor line with packages in a warehouse.
+13,PinTwist,Warehouse Automation,No ImageAI detection at >=90% threshold,warehouse shelves; boxes; small robot arm,"Warehouse storage area with rows of shelves, boxes, and a compact robotic arm."
+14,PinTwist,Warehouse Automation,car; car; car; car; car,warehouse building; trucks; loading docks; drones,Isometric smart-warehouse building with trucks at loading docks and drones above the facility.
+15,PinTwist,Warehouse Automation,person; person,warehouse aisle; forklift; pallets; boxes; worker,"Large warehouse aisle with a forklift, stacked pallets/boxes, and a worker."
+16,PinTwist,Warehouse Automation,No ImageAI detection at >=90% threshold,infographic; conveyor; boxes; warehouse automation text,"Infographic explaining warehouse automation, illustrated with a conveyor belt and boxes."
+17,PinTwist,Warehouse Automation,No ImageAI detection at >=90% threshold,warehouse aisle; autonomous robots; digital overlays; screens,Futuristic warehouse aisle with autonomous robots and augmented digital monitoring overlays.
+18,PinTwist,Warehouse Automation,person; person,warehouse racks; forklift; digital twin overlay,Warehouse with a forklift and a digital/virtual overlay representing automated inventory infrastructure.
+19,PinTwist,Warehouse Automation,car,futuristic warehouse; shelves; robots; digital interface,"High-tech warehouse with automated floor robots, shelving, and transparent data displays."
+20,PinTwist,Warehouse Automation,person,tablet dashboard; hand; warehouse racks; digital data,Close-up of a tablet used to monitor warehouse metrics with storage racks in the background.
+21,PinTwist,Warehouse Automation,No ImageAI detection at >=90% threshold,warehouse shelves; packages; tracking icons; worker,Warehouse aisle with packages and overlaid tracking/location icons for inventory monitoring.
+22,PinTwist,Warehouse Automation,No ImageAI detection at >=90% threshold,warehouse aisle; autonomous mobile robots; shelves,Narrow warehouse aisle with autonomous mobile robots moving between tall storage shelves.
+23,PinTwist,Warehouse Automation,No ImageAI detection at >=90% threshold,warehouse aisle; racks; digital overlays; data visualization,Warehouse corridor enhanced with digital analytics and monitoring overlays.
+24,PinTwist,Warehouse Automation,person; cell phone,person; tablet; inventory dashboard; shelves; boxes,Person using a tablet-based inventory system beside organized warehouse shelves and boxes.
+25,PinTwist,Warehouse Automation,No ImageAI detection at >=90% threshold,warehouse aisle; robotic arm; drones; autonomous robots,"Automated warehouse with robotic equipment, drones, and mobile robots working in the aisle."
+26,PinTwist,Warehouse Automation,train,warehouse; stacked boxes; autonomous robot,Warehouse filled with stacked cartons and a small autonomous warehouse vehicle.
+27,PinTwist,Warehouse Automation,person,warehouse exterior; delivery trucks; loading docks; pallets,"Warehouse distribution center exterior with delivery trucks, docks, and pallets."
+28,PinTwist,Warehouse Automation,No ImageAI detection at >=90% threshold,tablet; computer devices; cloud icons; warehouse system graphic,Technology illustration showing digital devices connected to a smart warehouse/cloud management system.
+29,PinTwist,Warehouse Automation,person; person; truck,warehouse workers; digital dashboard; robots; boxes,Workers in a warehouse reviewing a large digital dashboard while automated equipment operates nearby.
+30,PinTwist,Warehouse Automation,No ImageAI detection at >=90% threshold,warehouse racks; forklifts; mobile robots; crates,"Warehouse layout with tall racks, forklifts/mobile robots, and storage crates."
+31,PinTwist,Warehouse Automation,person; cell phone,warehouse worker; tablet; shelves; digital overlay,Worker using a tablet in a warehouse aisle with a transparent digital inventory overlay.
+32,PinTwist,Warehouse Automation,No ImageAI detection at >=90% threshold,warehouse aisle; autonomous mobile robots; boxes; shelves,Automated storage aisle with small mobile robots carrying boxes.
+33,PinTwist,Warehouse Automation,person; person; person; person; person; person,warehouse; forklifts; pallets; boxes; workers,"Large warehouse with forklifts, pallets, boxes, and workers in the central aisle."
+34,PinTwist,Warehouse Automation,person; person; person; person; person; tvmonitor,automated warehouse; robots; digital management screen; shelves,Smart warehouse scene with mobile robots and a large warehouse-management display.
+35,PinMetrics,Last Mile Delivery,person; truck,smartphone map; delivery worker; scooter; van; packages,"Last-mile delivery illustration combining a smartphone map, courier, scooter/van, and parcels."
+36,PinMetrics,Last Mile Delivery,person; person; person; person; person; person; person; car; car; car,delivery robot; city street; drone; package,"Autonomous last-mile delivery scene with a sidewalk robot, drone, and package in an urban area."
+37,PinMetrics,Last Mile Delivery,person,location pin; delivery truck; phone; person,"Delivery illustration centered on a location pin, truck, smartphone, and person."
+38,PinMetrics,Last Mile Delivery,No ImageAI detection at >=90% threshold,drone; package,Drone flying while carrying a parcel underneath.
+39,PinMetrics,Last Mile Delivery,No ImageAI detection at >=90% threshold,same-day delivery text; button; stopwatch icon,Graphic emphasizing same-day delivery using a large labeled button and time/stopwatch symbol.
+40,PinMetrics,Last Mile Delivery,person; car; car; car; car,delivery driver; van; tablet map; packages,Driver inside a delivery van using a tablet/navigation screen with parcels nearby.
+41,PinMetrics,Last Mile Delivery,truck,delivery van; smartphone map; packages,Delivery van and parcels shown beside a smartphone with a location map.
+42,PinMetrics,Last Mile Delivery,person; bicycle; aeroplane,bicycle courier; package; city; drone,Illustrated bicycle courier carrying packages in a city scene with drones in the background.
+43,PinMetrics,Last Mile Delivery,person; person; person; person; person; person; car; car; motorbike,motorcycle courier; city street; delivery box,Motorcycle courier carrying a delivery box through a city street.
+44,PinMetrics,Last Mile Delivery,person; person; clock,two people; package; delivery icons; smartphone,Illustration of a package handoff supported by delivery and tracking icons.
+45,PinMetrics,Last Mile Delivery,person; motorbike,motorcycle courier; package; advertisement text,Delivery advertisement featuring a motorcycle courier carrying a parcel.
+46,PinMetrics,Last Mile Delivery,person; truck,small electric delivery vehicle; man; cargo box,Man standing beside a compact electric last-mile delivery vehicle with a cargo compartment.
+47,PinMetrics,Last Mile Delivery,person,courier; customer hand; box; handheld scanner,Courier handing over a box while a handheld device/scanner is used during delivery.
+48,PinMetrics,Last Mile Delivery,person; person,courier; customer; packages,Courier handing multiple packages to a customer at a doorstep.
+49,PinMetrics,Last Mile Delivery,person; person; person; person; person; traffic light; traffic light,delivery vans; boxes; city street,Row of orange delivery vans parked by a city building with stacks of parcels nearby.
+50,PinMetrics,Last Mile Delivery,No ImageAI detection at >=90% threshold,delivery van; city street,White delivery van moving quickly through an urban street.
+51,PinMetrics,Last Mile Delivery,person,last mile delivery infographic; scooter; person; map icons,Infographic explaining last-mile delivery using a scooter courier and map/route symbols.
+52,PinMetrics,Last Mile Delivery,aeroplane; truck,airplane; truck; packages; globe,"Global logistics illustration with an airplane, cargo truck, packages, and the Earth."
+53,PinMetrics,Last Mile Delivery,truck,smartphone map; parcel boxes; road; delivery vehicle,"Parcel-tracking graphic showing a smartphone map, road, parcels, and a delivery vehicle."
+54,PinMetrics,Last Mile Delivery,person; person,delivery van; smartphone; people; clock; payment icons,"Illustrated last-mile delivery system connecting a van, smartphone map, people, time, and payment icons."
+55,PinMetrics,Last Mile Delivery,No ImageAI detection at >=90% threshold,city; map pins; parcel; hand,Delivery-across-locations advertisement with multiple map pins placed over a city and a parcel in hand.
+56,PinMetrics,Last Mile Delivery,person,courier; packages; delivery truck,Courier standing beside a delivery vehicle filled with parcels.
+57,PinMetrics,Last Mile Delivery,motorbike,scooter; smartphone,Minimal illustration of a red delivery scooter next to a smartphone.
+58,PinMetrics,Last Mile Delivery,person,scooter courier; delivery box,Illustration of a fast-moving scooter courier carrying a delivery box.
+59,PinMetrics,Last Mile Delivery,No ImageAI detection at >=90% threshold,scooter courier; customer; package,Illustrated courier arriving on a scooter and handing a package to a customer.
+60,PinMetrics,Last Mile Delivery,No ImageAI detection at >=90% threshold,notebook; pen; logistics words,"Notebook page with the terms transport, delivery, last mile, service, and logistics linked together."
+61,PinMetrics,Last Mile Delivery,person; person; person; person; person; truck; cup,warehouse; forklift; delivery truck; tablet dashboard; workers,"Logistics operation showing a warehouse, forklift, delivery truck, workers, and a digital planning tablet."
+62,PinMetrics,Last Mile Delivery,No ImageAI detection at >=90% threshold,smartphone map; location pin; package; truck icon,"Digital last-mile tracking illustration with a smartphone map, location marker, package, and vehicle icon."
+63,PinMetrics,Last Mile Delivery,person; motorbike; cell phone,delivery person; scooter; smartphone map; package,Courier standing beside a delivery scooter with a phone/map and parcel.
+64,PinMetrics,Last Mile Delivery,motorbike,delivery person; scooter; package,3D-style delivery figure holding a package beside an orange scooter.
+65,PinMetrics,Last Mile Delivery,person; clock,courier; package; location pins; stopwatch,"Illustration of a courier running with a parcel, emphasizing speed and location tracking."
+66,PinMetrics,Last Mile Delivery,person; person,delivery workers; van; boxes; hand truck,Workers unloading many packages from a delivery van using a hand truck.
+67,PinMetrics,Last Mile Delivery,person; person,delivery van; advertisement text,Delivery-service advertisement featuring a branded van in motion.
+68,BulkoPin,Inventory Management,person,inventory dashboard; tablet; barcode scanner; boxes,"Inventory-management scene with boxes, a tablet dashboard, and a handheld barcode scanner."
+69,BulkoPin,Inventory Management,laptop,laptop; boxes; digital network icons,Laptop surrounded by boxes with connected digital/IoT inventory icons.
+70,BulkoPin,Inventory Management,bottle; bottle; bottle; bottle; pottedplant; pottedplant; pottedplant; remote,tablet dashboard; barcode scanner; shelves; boxes,"Inventory workspace with shelves and boxes, a tablet analytics dashboard, and barcode scanner."
+71,BulkoPin,Inventory Management,person,inventory infographic; shelves; worker; cart,Illustration of a worker managing stock between two warehouse shelving units with a shopping/cart icon.
+72,BulkoPin,Inventory Management,refrigerator; refrigerator,stacked boxes,Stack of cardboard boxes in a dim storage environment.
+73,BulkoPin,Inventory Management,No ImageAI detection at >=90% threshold,packages; magnifying glass; checklist,"Inventory-check illustration with packages, a magnifying glass, and a checklist."
+74,BulkoPin,Inventory Management,cup,boxes; papers; laptop chart; barcode scanner; desk,"Inventory office scene with boxes, paperwork, a laptop chart, and a barcode scanner on the desk."
+75,BulkoPin,Inventory Management,person,person; app icons; smartphone/social icons,"Person surrounded by many digital application icons, suggesting information overload or digital management."
+76,BulkoPin,Inventory Management,person; person; cell phone,warehouse worker; boxes; conveyor; monitor dashboard; scanner,"Worker at a warehouse packing/receiving station with boxes, conveyor, monitor, and scanning equipment."
+77,BulkoPin,Inventory Management,No ImageAI detection at >=90% threshold,stock infographic; boxes; shelves; clipboard,"Stock-management illustration with boxes, shelving, a checklist/clipboard, and inventory charts."
+78,BulkoPin,Inventory Management,person; person; laptop,warehouse workers; laptop; boxes; barcode scanner,"Two warehouse workers reviewing inventory near boxes, a laptop, and a barcode scanner."
+79,BulkoPin,Inventory Management,person,tablet dashboard; warehouse shelves; hand,Close-up of a tablet showing warehouse-management metrics in front of storage racks.
+80,BulkoPin,Inventory Management,No ImageAI detection at >=90% threshold,papers; documents,Large group of paper sheets/documents arranged in a circular scattered pattern.
+81,BulkoPin,Inventory Management,No ImageAI detection at >=90% threshold,warehouse shelves; digital icons; IoT overlay,Warehouse aisle with boxes and overlaid connected-technology/IoT inventory symbols.
+82,BulkoPin,Inventory Management,person; book; book,worker; cardboard box; warehouse shelves,Warehouse worker handling a cardboard box near storage racks.
+83,BulkoPin,Inventory Management,person; laptop,worker; computer monitor; inventory software; clipboard; shelves,Employee using inventory software on a desktop computer while holding a clipboard in a stockroom.
+84,BulkoPin,Inventory Management,person; person; person; person,warehouse worker; tablet; forklift; autonomous cart; boxes,Warehouse manager using a tablet near a forklift/autonomous cart and stacked boxes.
+85,BulkoPin,Inventory Management,person; person; person; person; truck,warehouse; forklifts; boxes; workers; pallets,"Busy warehouse floor with forklifts, workers, pallets, and many boxes."
+86,BulkoPin,Inventory Management,person; book,warehouse worker; clipboard; shelves; boxes,Warehouse employee holding a clipboard in front of stocked shelving.
+87,BulkoPin,Inventory Management,person; person; person; person; truck; tvmonitor; keyboard; cell phone,computer; tablet; phone; barcode scanner; printer; warehouse,"Inventory-management workstation with several devices, barcode scanning equipment, and a warehouse background."
+88,BulkoPin,Inventory Management,person,hands; cardboard box; warehouse shelves,Close-up of a person carrying a cardboard box inside a warehouse.
+89,BulkoPin,Inventory Management,person; person; refrigerator,retail workers; grocery shelves; clipboards; refrigerator,Retail inventory-check scene with employees reviewing stocked shelves and refrigerated products.
+90,BulkoPin,Inventory Management,person,warehouse worker; scanner/tablet; shelves,Worker scanning or checking inventory beside warehouse racks.
+91,BulkoPin,Inventory Management,person; cup,worker illustration; barcode scanner; barcode; boxes; bottles,Inventory illustration showing a worker scanning products and boxes beside a large barcode.
+92,BulkoPin,Inventory Management,train,warehouse conveyor; box; digital IoT icons,Cardboard box on a conveyor with overlaid connected-inventory and automation icons.
+93,BulkoPin,Inventory Management,truck,warehouse aisle; forklift; shelves; boxes,"Dark warehouse aisle with tall storage shelves, boxes, and a forklift."
+94,BulkoPin,Inventory Management,person; keyboard,inventory worker; desktop computer; boxes; handheld device,Illustration of a worker updating inventory on a desktop computer while holding a handheld device.
+95,BulkoPin,Inventory Management,No ImageAI detection at >=90% threshold,inventory binder; spreadsheet; pen,Office close-up of a binder labeled Inventory on top of inventory paperwork/spreadsheets.
+96,BulkoPin,Inventory Management,No ImageAI detection at >=90% threshold,inventory management document; pen; office desk,Document labeled Inventory Management with a pen on an office desk.
+97,BulkoPin,Inventory Management,person; cell phone,warehouse worker; tablet; shelves; AR dashboard,Warehouse worker holding a tablet with augmented inventory analytics displayed over the aisle.
+98,BulkoPin,Inventory Management,person,warehouse worker; box; shelves; clipboard,Worker selecting/checking a box on warehouse shelving while holding a clipboard.
+99,BulkoPin,Inventory Management,No ImageAI detection at >=90% threshold,warehouse boxes; shelves; digital supply chain icons,Warehouse boxes and shelving with overlaid connected supply-chain/inventory icons.
+100,BulkoPin,Inventory Management,person; person; person; person; person; person,tablet dashboard; warehouse; workers; forklift; boxes,"Person holding a tablet analytics dashboard in a warehouse with workers, equipment, and boxes behind it."

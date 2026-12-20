@@ -1,0 +1,188 @@
+Image_ID,Tool,Topic,Object,Confidence
+1,PinTwist,Warehouse Automation,tvmonitor,99.84
+2,PinTwist,Warehouse Automation,truck,97.58
+3,PinTwist,Warehouse Automation,person,99.99
+3,PinTwist,Warehouse Automation,person,99.8
+4,PinTwist,Warehouse Automation,cell phone,95.15
+5,PinTwist,Warehouse Automation,car,94.51
+6,PinTwist,Warehouse Automation,truck,93.15
+7,PinTwist,Warehouse Automation,person,99.94
+7,PinTwist,Warehouse Automation,person,99.99
+7,PinTwist,Warehouse Automation,person,99.99
+7,PinTwist,Warehouse Automation,person,99.96
+7,PinTwist,Warehouse Automation,person,99.16
+9,PinTwist,Warehouse Automation,person,99.94
+9,PinTwist,Warehouse Automation,tvmonitor,95.18
+9,PinTwist,Warehouse Automation,cell phone,99.89
+14,PinTwist,Warehouse Automation,car,98.67
+14,PinTwist,Warehouse Automation,car,98.96
+14,PinTwist,Warehouse Automation,car,99.35
+14,PinTwist,Warehouse Automation,car,98.7
+14,PinTwist,Warehouse Automation,car,98.67
+15,PinTwist,Warehouse Automation,person,99.99
+15,PinTwist,Warehouse Automation,person,99.97
+18,PinTwist,Warehouse Automation,person,99.97
+18,PinTwist,Warehouse Automation,person,99.97
+19,PinTwist,Warehouse Automation,car,94.44
+20,PinTwist,Warehouse Automation,person,99.91
+24,PinTwist,Warehouse Automation,person,99.99
+24,PinTwist,Warehouse Automation,cell phone,93.92
+26,PinTwist,Warehouse Automation,train,91.05
+27,PinTwist,Warehouse Automation,person,99.56
+29,PinTwist,Warehouse Automation,person,100.0
+29,PinTwist,Warehouse Automation,person,99.99
+29,PinTwist,Warehouse Automation,truck,97.83
+31,PinTwist,Warehouse Automation,person,100.0
+31,PinTwist,Warehouse Automation,cell phone,99.81
+33,PinTwist,Warehouse Automation,person,100.0
+33,PinTwist,Warehouse Automation,person,99.99
+33,PinTwist,Warehouse Automation,person,100.0
+33,PinTwist,Warehouse Automation,person,99.95
+33,PinTwist,Warehouse Automation,person,99.96
+33,PinTwist,Warehouse Automation,person,99.99
+34,PinTwist,Warehouse Automation,person,100.0
+34,PinTwist,Warehouse Automation,person,100.0
+34,PinTwist,Warehouse Automation,person,100.0
+34,PinTwist,Warehouse Automation,person,99.99
+34,PinTwist,Warehouse Automation,person,99.9
+34,PinTwist,Warehouse Automation,tvmonitor,99.92
+35,PinMetrics,Last Mile Delivery,person,100.0
+35,PinMetrics,Last Mile Delivery,truck,98.82
+36,PinMetrics,Last Mile Delivery,person,99.99
+36,PinMetrics,Last Mile Delivery,person,99.99
+36,PinMetrics,Last Mile Delivery,person,99.96
+36,PinMetrics,Last Mile Delivery,person,98.78
+36,PinMetrics,Last Mile Delivery,person,98.69
+36,PinMetrics,Last Mile Delivery,person,97.54
+36,PinMetrics,Last Mile Delivery,person,99.22
+36,PinMetrics,Last Mile Delivery,car,91.71
+36,PinMetrics,Last Mile Delivery,car,99.01
+36,PinMetrics,Last Mile Delivery,car,99.52
+37,PinMetrics,Last Mile Delivery,person,99.88
+40,PinMetrics,Last Mile Delivery,person,99.71
+40,PinMetrics,Last Mile Delivery,car,93.49
+40,PinMetrics,Last Mile Delivery,car,99.79
+40,PinMetrics,Last Mile Delivery,car,99.85
+40,PinMetrics,Last Mile Delivery,car,99.1
+41,PinMetrics,Last Mile Delivery,truck,94.56
+42,PinMetrics,Last Mile Delivery,person,99.99
+42,PinMetrics,Last Mile Delivery,bicycle,93.54
+42,PinMetrics,Last Mile Delivery,aeroplane,99.95
+43,PinMetrics,Last Mile Delivery,person,100.0
+43,PinMetrics,Last Mile Delivery,person,99.97
+43,PinMetrics,Last Mile Delivery,person,97.92
+43,PinMetrics,Last Mile Delivery,person,99.83
+43,PinMetrics,Last Mile Delivery,person,98.93
+43,PinMetrics,Last Mile Delivery,person,99.68
+43,PinMetrics,Last Mile Delivery,car,96.24
+43,PinMetrics,Last Mile Delivery,car,96.3
+43,PinMetrics,Last Mile Delivery,motorbike,99.76
+44,PinMetrics,Last Mile Delivery,person,100.0
+44,PinMetrics,Last Mile Delivery,person,100.0
+44,PinMetrics,Last Mile Delivery,clock,98.91
+45,PinMetrics,Last Mile Delivery,person,99.88
+45,PinMetrics,Last Mile Delivery,motorbike,99.88
+46,PinMetrics,Last Mile Delivery,person,99.98
+46,PinMetrics,Last Mile Delivery,truck,99.54
+47,PinMetrics,Last Mile Delivery,person,99.93
+48,PinMetrics,Last Mile Delivery,person,99.99
+48,PinMetrics,Last Mile Delivery,person,99.98
+49,PinMetrics,Last Mile Delivery,person,100.0
+49,PinMetrics,Last Mile Delivery,person,99.99
+49,PinMetrics,Last Mile Delivery,person,99.99
+49,PinMetrics,Last Mile Delivery,person,99.79
+49,PinMetrics,Last Mile Delivery,person,99.77
+49,PinMetrics,Last Mile Delivery,traffic light,100.0
+49,PinMetrics,Last Mile Delivery,traffic light,99.99
+51,PinMetrics,Last Mile Delivery,person,99.99
+52,PinMetrics,Last Mile Delivery,aeroplane,99.99
+52,PinMetrics,Last Mile Delivery,truck,99.89
+53,PinMetrics,Last Mile Delivery,truck,99.03
+54,PinMetrics,Last Mile Delivery,person,99.99
+54,PinMetrics,Last Mile Delivery,person,99.99
+56,PinMetrics,Last Mile Delivery,person,99.99
+57,PinMetrics,Last Mile Delivery,motorbike,99.66
+58,PinMetrics,Last Mile Delivery,person,100.0
+61,PinMetrics,Last Mile Delivery,person,99.99
+61,PinMetrics,Last Mile Delivery,person,99.97
+61,PinMetrics,Last Mile Delivery,person,98.88
+61,PinMetrics,Last Mile Delivery,person,99.99
+61,PinMetrics,Last Mile Delivery,person,99.96
+61,PinMetrics,Last Mile Delivery,truck,99.41
+61,PinMetrics,Last Mile Delivery,cup,98.57
+63,PinMetrics,Last Mile Delivery,person,100.0
+63,PinMetrics,Last Mile Delivery,motorbike,99.85
+63,PinMetrics,Last Mile Delivery,cell phone,99.3
+64,PinMetrics,Last Mile Delivery,motorbike,99.82
+65,PinMetrics,Last Mile Delivery,person,99.98
+65,PinMetrics,Last Mile Delivery,clock,99.86
+66,PinMetrics,Last Mile Delivery,person,100.0
+66,PinMetrics,Last Mile Delivery,person,99.98
+67,PinMetrics,Last Mile Delivery,person,99.82
+67,PinMetrics,Last Mile Delivery,person,99.95
+68,BulkoPin,Inventory Management,person,99.97
+69,BulkoPin,Inventory Management,laptop,92.21
+70,BulkoPin,Inventory Management,bottle,99.91
+70,BulkoPin,Inventory Management,bottle,99.86
+70,BulkoPin,Inventory Management,bottle,99.62
+70,BulkoPin,Inventory Management,bottle,99.81
+70,BulkoPin,Inventory Management,pottedplant,99.77
+70,BulkoPin,Inventory Management,pottedplant,99.63
+70,BulkoPin,Inventory Management,pottedplant,99.77
+70,BulkoPin,Inventory Management,remote,91.37
+71,BulkoPin,Inventory Management,person,99.96
+72,BulkoPin,Inventory Management,refrigerator,98.83
+72,BulkoPin,Inventory Management,refrigerator,99.69
+74,BulkoPin,Inventory Management,cup,99.94
+75,BulkoPin,Inventory Management,person,99.8
+76,BulkoPin,Inventory Management,person,99.55
+76,BulkoPin,Inventory Management,person,99.97
+76,BulkoPin,Inventory Management,cell phone,98.91
+78,BulkoPin,Inventory Management,person,99.98
+78,BulkoPin,Inventory Management,person,99.96
+78,BulkoPin,Inventory Management,laptop,99.73
+79,BulkoPin,Inventory Management,person,97.35
+82,BulkoPin,Inventory Management,person,98.28
+82,BulkoPin,Inventory Management,book,99.57
+82,BulkoPin,Inventory Management,book,93.98
+83,BulkoPin,Inventory Management,person,99.98
+83,BulkoPin,Inventory Management,laptop,98.04
+84,BulkoPin,Inventory Management,person,99.98
+84,BulkoPin,Inventory Management,person,99.98
+84,BulkoPin,Inventory Management,person,99.98
+84,BulkoPin,Inventory Management,person,99.97
+85,BulkoPin,Inventory Management,person,99.89
+85,BulkoPin,Inventory Management,person,99.92
+85,BulkoPin,Inventory Management,person,99.98
+85,BulkoPin,Inventory Management,person,99.76
+85,BulkoPin,Inventory Management,truck,94.23
+86,BulkoPin,Inventory Management,person,99.95
+86,BulkoPin,Inventory Management,book,97.3
+87,BulkoPin,Inventory Management,person,100.0
+87,BulkoPin,Inventory Management,person,99.95
+87,BulkoPin,Inventory Management,person,99.98
+87,BulkoPin,Inventory Management,person,99.84
+87,BulkoPin,Inventory Management,truck,99.44
+87,BulkoPin,Inventory Management,tvmonitor,99.91
+87,BulkoPin,Inventory Management,keyboard,99.36
+87,BulkoPin,Inventory Management,cell phone,99.8
+88,BulkoPin,Inventory Management,person,99.98
+89,BulkoPin,Inventory Management,person,99.97
+89,BulkoPin,Inventory Management,person,99.99
+89,BulkoPin,Inventory Management,refrigerator,98.7
+90,BulkoPin,Inventory Management,person,99.95
+91,BulkoPin,Inventory Management,person,99.87
+91,BulkoPin,Inventory Management,cup,97.81
+92,BulkoPin,Inventory Management,train,97.83
+93,BulkoPin,Inventory Management,truck,98.07
+94,BulkoPin,Inventory Management,person,99.84
+94,BulkoPin,Inventory Management,keyboard,97.37
+97,BulkoPin,Inventory Management,person,99.99
+97,BulkoPin,Inventory Management,cell phone,98.86
+98,BulkoPin,Inventory Management,person,100.0
+100,BulkoPin,Inventory Management,person,100.0
+100,BulkoPin,Inventory Management,person,99.99
+100,BulkoPin,Inventory Management,person,100.0
+100,BulkoPin,Inventory Management,person,100.0
+100,BulkoPin,Inventory Management,person,99.99
+100,BulkoPin,Inventory Management,person,99.97

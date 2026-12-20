@@ -1,0 +1,8 @@
+Metric,AWS Rekognition (Q2),ImageAI (Q3),ChatGPT (Q4)
+Images analyzed,20,100,100
+Images with output,19,72,100
+Total output rows/detections,75,187,100 image-level analyses
+Unique labels/objects,30,19,Not directly comparable; free-form descriptive labels
+Confidence handling,Numeric confidence; Q2 retained >=90%,Numeric confidence; Q3 retained >=90%,No calibrated confidence score
+Typical output,Broad labels and scene concepts,Concrete object classes,Objects plus scene/context interpretation
+Directly shared images between Q2 set and Q3 master,13,13 shared with Q2 set,Uses full Q3 100-image master
